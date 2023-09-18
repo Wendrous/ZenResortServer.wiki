@@ -1,2 +1,0 @@
-Boss Packs
-Map Packs

@@ -1,3 +1,5 @@
+## Core Bosses
+- Slender Man & Kate
 # ROTATION ALPHA
 ## Boss Pack 1
 ## Boss Pack 2

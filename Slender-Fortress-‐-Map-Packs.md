@@ -38,7 +38,8 @@
 * slender_fiveroundsatfreddys_b6
 * slender_fright_yard_b1f
 * slender_junction_b3
-* slender_offices_r2a_fix
+* slender_offices_r2b (NOT RELEASED)
+* slender_return_to_freddys_b4 (NOT RELEASED)
 * slender_the_ward_r1a
 * slender_xenophobia_b2
 ## Adventure Map Pack
@@ -48,7 +49,7 @@
 * slender_mountaincomplex_v2b
 * slender_storage_zero_b2
 * slender_swarm_v3b
-* slender_xenoverse_v3b
+* slender_xenoverse_v4 (NOT RELEASED)
 ## Arena Map Pack
 * slender_biotics_lab_v1b
 * slender_mombasa_v1b

@@ -1,126 +1,141 @@
-### Core Bosses
-- Slender Man & Kate
 ## ROTATION ALPHA
 ### Boss Pack 1
-1. Slender Man, Kate & Charlie
-2. Babu & Kuszo
-3. Lambent Gunker
-4. Cazadors
-5. Huggy Wuggy
-6. Fiddletsicks
-7. Ayuwoki Michael Jackson & Miracle Johnson
-8. Dullahan
+Slender Man, Kate & Charlie
+<br>Babu & Kuszo
+<br>Lambent Gunker
+<br>Cazadors
+<br>Huggy Wuggy
+<br>Fiddletsicks
+<br>Ayuwoki Michael Jackson & Miracle Johnson
+<br>Dullahan
 
 ### Boss Pack 2
-1. Murder Monkeys
-2. Jetstream Sam
-3. Anita Anderson
-4. Slashers & Ubermorph
-5. Minecraft Mobs
-6. Paranoia
-7. Dojima Lieutenants
-8. Rave Slashers
+Murder Monkeys
+<br>Jetstream Sam
+<br>Anita Anderson
+<br>Slashers & Ubermorph
+<br>Minecraft Mobs
+<br>Paranoia
+<br>Dojima Lieutenants
+<br>Rave Slashers
 
 ### Boss Pack 3
-1. Pyramid Head
-2. Glamrock Trio
-3. Bill Cipher
-4. Shipahoy Dudley
-5. Tsukuyomi & Froppy
-6. Avogadro
-7. The Ghouls' Forest Series
-8. Tor
+Pyramid Head
+<br>Glamrock Trio
+<br>Bill Cipher
+<br>Shipahoy Dudley
+<br>Tsukuyomi & Froppy
+<br>Avogadro
+<br>The Ghouls' Forest Series
+<br>Tor
 
 ### Boss Pack 4
-1. Driller Killer
-2. Hazmat Trio
-3. Tuurngait Hunter
-4. Knight Artorias
-5. Armless
-6. The Cannibal
-7. Insanity
-8. Torna Trio
+Driller Killer
+<br>Hazmat Trio
+<br>Tuurngait Hunter
+<br>Knight Artorias
+<br>Armless
+<br>The Cannibal
+<br>Insanity
+<br>Torna Trio
 
 ### Boss Pack 5
-1. Senator Armstrong
-2. Prisoners
-3. Green Goblin
-4. The Addiction
-5. Trypophobia
-6. Queen Vanessa
-7. Jhin
-8. The Antagonist
+Senator Armstrong
+<br>Prisoners
+<br>Green Goblin
+<br>The Addiction
+<br>Trypophobia
+<br>Queen Vanessa
+<br>Jhin
+<br>The Antagonist
 
 ### Boss Pack 6
-1. The Bogeyman
-2. Buffy & Skinny
-3. F.E.A.R Replicants
-4. Burnouts
-5. Skin Stealer
-6. Goliath & Psychos
-7. Bulldozers & Cloaker
-8. Book Simon
+The Bogeyman
+<br>Buffy & Skinny
+<br>F.E.A.R Replicants
+<br>Burnouts
+<br>Skin Stealer
+<br>Goliath & Psychos
+<br>Bulldozers & Cloaker
+<br>Book Simon
 
 ### Boss Pack 7
-1. The Attraction
-2. Mr. X
-3. Joy Joy Gang
-4. Jaraxxus
-5. Michael Myers
-6. Martha
-7. Lucy
-8. Jason Voorhees
+The Attraction
+<br>Mr. X
+<br>Joy Joy Gang
+<br>Jaraxxus
+<br>Michael Myers
+<br>Martha
+<br>Lucy
+<br>Jason Voorhees
 
 ## ROTATION BETA
 ### Boss Pack 1
-1. Doctor Octopus
-2. Goro Majima
-3. Bethel Gang
-4. Jin Yoshida
-5. Liberty Prime
-6. Hatred & Floaters
-7. The Singularity
-8. Sephiroth
+Doctor Octopus
+<br>Goro Majima
+<br>Bethel Gang
+<br>Jin Yoshida
+<br>Liberty Prime
+<br>Hatred & Floaters
+<br>The Singularity
+<br>Sephiroth
 
 ### Boss Pack 2
-1. Aka Manto
-2. The Bunker
-3. Locust Berserker
-4. Villar
-5. Gargantua
-6. Trollge
-7. Kazuya Mishima
-8. Albert Wesker & Jill Valentine
+Aka Manto
+<br>The Bunker
+<br>Locust Berserker
+<br>Villar
+<br>Gargantua
+<br>Trollge
+<br>Kazuya Mishima
+<br>Albert Wesker & Jill Valentine
 
 ### Boss Pack 3
-1. T-800
-2. Reapers
-3. Witch
-4. Raiden Shogun
-5. Pyke
-6. Killing Floor Toy Masters
-7. Beheaded Kamikazes & Rocketeer
-8. Khamsin
+T-800
+<br>Reapers
+<br>Witch
+<br>Raiden Shogun
+<br>Pyke
+<br>Killing Floor Toy Masters
+<br>Beheaded Kamikazes & Rocketeer
+<br>Khamsin
 
 ### Boss Pack 4
-1. GOHOME
-2. Reaper Nurses
-3. Chryssalid
-4. Abominations
-5. Mutant Bosses
-6. Spaceland Duo
-7. Sisters of the Damned
-8. Phasmo
+GOHOME
+<br>Reaper Nurses
+<br>Chryssalid
+<br>Abominations
+<br>Mutant Bosses
+<br>Spaceland Duo
+<br>Sisters of the Damned
+<br>Phasmo
 
 ### Boss Pack 5
-1. Manhunt Smileys
-2. Margwas
-3. Herex & Ghostmane Stalker
-4. Night Ripper
-5. The Rake
-6. Blood Warden
-7. Sett
-8. Marcus
+Manhunt Smileys
+<br>Margwas
+<br>Herex & Ghostmane Stalker
+<br>Night Ripper
+<br>The Rake
+<br>Blood Warden
+<br>Sett
+<br>Marcus
+
 ### Boss Pack 6
+Xenomorph
+<br>Monsoon
+<br>F.E.A.R. Heavy Trooper
+<br>Terry Akers
+<br>Nemesis
+<br>Craig & Sawrunner
+<br>Quadralex
+<br>Mr. White
+
 ### Boss Pack 7
-### Boss Pack 8
+Thrasher
+<br>Construct Infected
+<br>The Director
+<br>Mace & Sawer
+<br>KF2 Bloat
+<br>Brumak
+<br>OpFor
+<br>The Demogorgon

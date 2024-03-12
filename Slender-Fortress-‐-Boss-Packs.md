@@ -14,7 +14,7 @@ Murder Monkeys
 <br>Jetstream Sam
 <br>Anita Anderson
 <br>Slashers & Ubermorph
-<br>Minecraft Mobs
+<br>Scrake
 <br>Paranoia
 <br>Dojima Lieutenants
 <br>Rave Slashers
@@ -23,7 +23,7 @@ Murder Monkeys
 Pyramid Head
 <br>Glamrock Trio
 <br>Bill Cipher
-<br>Shipahoy Dudley
+<br>Sundowner
 <br>Tsukuyomi & Froppy
 <br>Avogadro
 <br>The Ghouls' Forest Series

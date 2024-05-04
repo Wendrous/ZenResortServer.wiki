@@ -26,7 +26,7 @@ Pyramid Head
 <br>Sundowner
 <br>Tsukuyomi & Froppy
 <br>Avogadro
-<br>The Ghouls' Forest Series
+<br>Piggsy
 <br>Tor
 
 ### Boss Pack 4

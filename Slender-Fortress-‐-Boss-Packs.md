@@ -51,10 +51,9 @@ Senator Armstrong
 
 ### Boss Pack 6
 The Bogeyman
-<br>Buffy & Skinny
-<br>F.E.A.R Replicants
+<br>War Dogs
+<br>Kazuma Kiryu
 <br>Burnouts
-<br>Skin Stealer
 <br>Goliath & Psychos
 <br>Bulldozers & Cloaker
 <br>Book Simon

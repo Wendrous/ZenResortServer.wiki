@@ -45,7 +45,6 @@ Senator Armstrong
 <br>Green Goblin
 <br>The Addiction
 <br>Trypophobia
-<br>Queen Vanessa
 <br>Jhin
 <br>The Antagonist
 
@@ -55,7 +54,6 @@ The Bogeyman
 <br>Kazuma Kiryu
 <br>Burnouts
 <br>Goliath & Psychos
-<br>Bulldozers & Cloaker
 <br>Book Simon
 
 ### Boss Pack 7
@@ -106,7 +104,6 @@ GOHOME
 <br>Abominations
 <br>Mutant Bosses
 <br>Spaceland Duo
-<br>Sisters of the Damned
 <br>Phasmo
 
 ### Boss Pack 5

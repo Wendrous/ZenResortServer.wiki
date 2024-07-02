@@ -34,10 +34,10 @@ Driller Killer
 <br>Hazmat Trio
 <br>Tuurngait Hunter
 <br>Knight Artorias
-<br>Armless
 <br>The Cannibal
-<br>Insanity
 <br>Torna Trio
+<br>Homelander
+<br>Russell Northrop
 
 ### Boss Pack 5
 Senator Armstrong
@@ -65,6 +65,15 @@ The Attraction
 <br>Martha
 <br>Lucy
 <br>Jason Voorhees
+
+### Boss Pack 8
+Russian Mangler Soldier + Valkyrie Drone
+<br>Omni-Man
+<br>Smoker
+<br>Lethal Company Gang
+<br>Mannequin
+<br>Bobbies
+<br>Consul M & N
 
 ## ROTATION BETA
 ### Boss Pack 1
@@ -105,6 +114,7 @@ GOHOME
 <br>Mutant Bosses
 <br>Spaceland Duo
 <br>Phasmo
+<br>Armless
 
 ### Boss Pack 5
 Manhunt Smileys

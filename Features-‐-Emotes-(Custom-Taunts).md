@@ -1,6 +1,6 @@
 List of custom taunts. Can be accessible by typing !emotes or sm_emote in console.
 
-### All class
+## All class
 Company Jig
 <br>Disco Fever / Disco dance
 <br>Mr Libido / The Hustle
@@ -17,18 +17,18 @@ Company Jig
 <br>Orange Justice
 <br>Get Griddy
 
-### Multi-class
+## Multi-class
 True Heart
 <br>Zippy
 
-### Scout
+## Scout
 Girls
 <br>Daddy
 <br>I'm Han Solo
 
-### Demoman
+## Demoman
 Samurai Ondo
 
-### Spy
+## Spy
 Gentleman
 <br>Heartbeat

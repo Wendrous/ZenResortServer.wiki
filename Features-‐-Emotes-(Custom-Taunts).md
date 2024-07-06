@@ -17,7 +17,7 @@ Company Jig
 <br>Orange Justice
 <br>Get Griddy
 
-## Multi-class
+## Multi-class (Available for some classes)
 True Heart
 <br>Zippy
 

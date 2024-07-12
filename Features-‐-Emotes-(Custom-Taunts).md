@@ -9,7 +9,7 @@ California Gurls
 <br>Driftveil dance 
 <br>Get Griddy 
 <br>Company Jig 
-<br>Roblox thug shaker 
+<br>Roblox thug shaker (CHROMA users only)
 
 ## ROTATION ALPHA
 ### Multi-class

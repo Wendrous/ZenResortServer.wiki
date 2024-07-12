@@ -1,15 +1,15 @@
 List of custom taunts. Can be accessible by typing !emotes or sm_emote in console.
 
 ## CORE
-<br>California Gurls
-See Tinh
-Gangnam Style
+<br>California Gurls 
+See Tinh 
+Gangnam Style 
 Default Dance 
-Zero Two dance
-Driftveil dance
-Get Griddy
-Company Jig
-Roblox thug shaker
+Zero Two dance 
+Driftveil dance 
+Get Griddy 
+Company Jig 
+Roblox thug shaker 
 
 ## ROTATION ALPHA
 ### Multi-class

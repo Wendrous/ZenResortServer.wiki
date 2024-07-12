@@ -21,11 +21,11 @@ Toca Toca
 <br>Orange Justice
 
 ### Scout
-<br>Chitty Chitty Bang Bang!
-Marlon March
+Chitty Chitty Bang Bang!
+<br>Marlon March
 
 ### Spy
-<br>Gentleman
+Gentleman
 
 ## ROTATION BETA
 ### Multi-class

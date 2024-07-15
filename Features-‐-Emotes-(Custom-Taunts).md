@@ -1,6 +1,6 @@
 List of custom taunts. Can be accessible by typing !emotes or sm_emote in console.
 
-## CORE
+## Emotes list
 California Gurls 
 <br>See Tinh 
 <br>Gangnam Style 
@@ -10,31 +10,20 @@ California Gurls
 <br>Get Griddy 
 <br>Company Jig 
 <br>Roblox thug shaker (CHROMA users only)
-
-## ROTATION ALPHA
-### Multi-class
-Toca Toca
 <br>Specialist
 <br>True Heart
 <br>Friday Night
 <br>Thriller
 <br>Orange Justice
-
-### Scout
-Chitty Chitty Bang Bang!
-<br>Marlon March
-
-### Spy
-Gentleman
-
-## ROTATION BETA
-### Multi-class
-Ee Ja Nai Ka!
+<br>Toca Toca
+<br>Ee Ja Nai Ka!
 <br>Livesey Walk
 <br>Zippy
 
 ### Scout
-Girls
+Chitty Chitty Bang Bang!
+<br>Marlon March
+<br>Girls
 <br>Daddy
 <br>I'm Han Solo
 
@@ -45,4 +34,5 @@ Never Gonna
 Samurai Ondo
 
 ### Spy
-Heartbeat!
+Gentleman
+<br>Heartbeat!

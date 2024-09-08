@@ -1,29 +1,44 @@
+## MOD PACK ALPHA
+Astolfo Bean Plushie
+<br>Booty Executioner Heavies
+<br>Holy Grail Trio
+<br>Mr. Shakedown
+<br>Minos Prime
+
+## MOD PACK BETA
+Spanish Liberty Prime
+<br>PTSD Sephiroth
+<br>Sonic Fandub Duo
+<br>Jo Amon
+<br>Sisyphus Prime
+<br>Something Wicked
+
 ## ROTATION ALPHA
 ### Boss Pack 1
 Slender Man, Kate & Charlie
 <br>Babu & Kuszo
 <br>Lambent Gunker
 <br>Cazadors
-<br>Huggy Wuggy
+<br>Jetstream Sam
 <br>Fiddletsicks
-<br>Ayuwoki Michael Jackson & Miracle Johnson
 <br>Dullahan
+<br>Homelander
 
 ### Boss Pack 2
 Murder Monkeys
-<br>Jetstream Sam
+<br>Huggy Wuggy
 <br>Anita Anderson
 <br>Slashers & Ubermorph
 <br>Scrake
 <br>Paranoia
 <br>Dojima Lieutenants
-<br>Rave Slashers
+<br>Bill Cipher
 
 ### Boss Pack 3
 Pyramid Head
 <br>Glamrock Trio
-<br>Bill Cipher
 <br>Sundowner
+<br>Rave Slashers
 <br>Tsukuyomi & Froppy
 <br>Avogadro
 <br>Piggsy
@@ -35,26 +50,29 @@ Driller Killer
 <br>Tuurngait Hunter
 <br>Knight Artorias
 <br>The Cannibal
-<br>Torna Trio
-<br>Homelander
+<br>The Addiction
 <br>Russell Northrop
+<br>Ayuwoki Michael Jackson & Miracle Johnson
 
 ### Boss Pack 5
 Senator Armstrong
 <br>Prisoners
 <br>Green Goblin
-<br>The Addiction
 <br>Trypophobia
+<br>Torna Trio
 <br>Jhin
 <br>The Antagonist
+<br>Von Lycaon
 
 ### Boss Pack 6
 The Bogeyman
 <br>War Dogs
+<br>Ferryman
 <br>Kazuma Kiryu
 <br>Burnouts
 <br>Goliath & Psychos
 <br>Book Simon
+<br>Lao Gui
 
 ### Boss Pack 7
 The Attraction
@@ -62,18 +80,18 @@ The Attraction
 <br>Joy Joy Gang
 <br>Jaraxxus
 <br>Michael Myers
-<br>Martha
+<br>Leo Kasper
 <br>Lucy
-<br>Jason Voorhees
+<br>Lethal Company Gang
 
 ### Boss Pack 8
 Russian Mangler Soldier + Valkyrie Drone
 <br>Omni-Man
 <br>Smoker
-<br>Lethal Company Gang
 <br>Mannequin
 <br>Bobbies
 <br>Consul M & N
+<br>Jason Voorhees
 
 ## ROTATION BETA
 ### Boss Pack 1
@@ -91,8 +109,8 @@ Aka Manto
 <br>The Bunker
 <br>Locust Berserker
 <br>Villar
+<br>Brumak
 <br>Gargantua
-<br>Trollge
 <br>Kazuya Mishima
 <br>Albert Wesker & Jill Valentine
 
@@ -142,6 +160,73 @@ Thrasher
 <br>The Director
 <br>Mace & Sawer
 <br>KF2 Bloat
-<br>Brumak
+<br>Trollge
 <br>OpFor
 <br>The Demogorgon
+
+### Funny Fools Pack 1
+Ifni Chair & Chanir
+<br>Chef Greg's Gang
+<br>Discord Mod
+<br>Billy Herrington
+<br>Richard Boderman & Super Keller
+<br>Izuru Kamukura
+<br>Freddie Mercury
+<br>Russian Palpatine & King Gandalf
+<br>Shrek
+<br>S.T.A.L.K.E.R Bandits
+<br>Ena & Patrick
+<br>Hololand Trio
+
+### Funny Fools Pack 2
+Booty Burglar Trio
+<br>Demo Samedi
+<br>Drug Trio
+<br>Lewis Pepper
+<br>Rick Astley
+<br>Upheaval Trio
+<br>Upon Us Esco Bars
+<br>Sports Mr. X & Nemesis
+
+### PTSD Pack
+PTSD Emo Boys
+<br>PTSD Boxes
+<br>PTSD Poopin Gang
+<br>PTSD Summering Steadies
+
+### SCP Pack
+SCP-049
+<br>SCP-173
+<br>SCP-096
+<br>SCP-106
+<br>SCP-682
+<br>SCP-860-2
+<br>SCP-178-1
+
+### Survival Pack
+Xenomorph
+<br>Jason Voorhees
+<br>The Director
+<br>Omni-Man
+<br>KF2 Bloat
+<br>KF2 Patriarch
+<br>KF2 Matriarch
+<br>Monsoon
+<br>Chris Walker
+<br>Dr. Trager
+<br>Eddie Gluskin
+<br>Mr. X & Lickers
+<br>Nemesis
+<br>Homelander
+
+### Touhou Bosses
+The Tormented
+<br>Cirno
+<br>Nue Houjuu
+<br>Scarlet Sisters
+<br>Komeiji Sisters
+
+### PvE Bosses
+Jitterskull
+<br>Smoldering Cammuravi
+<br>Silvercoat Ethel

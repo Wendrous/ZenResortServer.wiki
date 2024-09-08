@@ -1,11 +1,11 @@
-## MOD PACK ALPHA
+# MOD PACK ALPHA
 Astolfo Bean Plushie
 <br>Booty Executioner Heavies
 <br>Holy Grail Trio
 <br>Mr. Shakedown
 <br>Minos Prime
 
-## MOD PACK BETA
+# MOD PACK BETA
 Spanish Liberty Prime
 <br>PTSD Sephiroth
 <br>Sonic Fandub Duo
@@ -13,7 +13,7 @@ Spanish Liberty Prime
 <br>Sisyphus Prime
 <br>Something Wicked
 
-## ROTATION ALPHA
+# ROTATION ALPHA
 ### Boss Pack 1
 Slender Man, Kate & Charlie
 <br>Babu & Kuszo
@@ -93,7 +93,7 @@ Russian Mangler Soldier + Valkyrie Drone
 <br>Consul M & N
 <br>Jason Voorhees
 
-## ROTATION BETA
+# ROTATION BETA
 ### Boss Pack 1
 Doctor Octopus
 <br>Goro Majima

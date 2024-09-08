@@ -164,6 +164,7 @@ Thrasher
 <br>OpFor
 <br>The Demogorgon
 
+# SET BOSS PACKS
 ### Funny Fools Pack 1
 Ifni Chair & Chanir
 <br>Chef Greg's Gang

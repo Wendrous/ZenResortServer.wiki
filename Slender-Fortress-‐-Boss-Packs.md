@@ -228,6 +228,6 @@ The Tormented
 <br>Komeiji Sisters
 
 ### PvE Bosses
-Jitterskull
+Jitterskull & Sjas
 <br>Smoldering Cammuravi
 <br>Silvercoat Ethel

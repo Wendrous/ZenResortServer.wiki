@@ -147,7 +147,7 @@ Manhunt Smileys
 ### Boss Pack 6
 Xenomorph
 <br>Monsoon
-<br>F.E.A.R. Heavy Trooper
+<br>Leland Coyle
 <br>Terry Akers
 <br>Nemesis
 <br>Craig & Sawrunner

@@ -66,9 +66,9 @@ Senator Armstrong
 
 ### Boss Pack 6
 The Bogeyman
-<br>War Dogs
+<br>Saskia & Andrew
 <br>Ferryman
-<br>Kazuma Kiryu
+<br>Kazuma Kiryu & Akira Nishikiyama
 <br>Burnouts
 <br>Goliath & Psychos
 <br>Book Simon

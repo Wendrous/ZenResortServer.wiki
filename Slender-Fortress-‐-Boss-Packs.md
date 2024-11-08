@@ -164,6 +164,16 @@ Thrasher
 <br>OpFor
 <br>The Demogorgon
 
+### Boss Pack 8
+<br>Intelligencer
+<br>Barney
+<br>Freddy Krueger
+<br>Jacket
+<br>Deadpool & Wolverine
+<br>The Cryptid
+<br>Swordsmachine
+<br>Moebius E, Q, U & V
+
 # SET BOSS PACKS
 ### Funny Fools Pack 1
 Ifni Chair & Chanir

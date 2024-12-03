@@ -93,6 +93,15 @@ Russian Mangler Soldier + Valkyrie Drone
 <br>Consul M & N
 <br>Jason Voorhees
 
+### Boss Pack 9
+The Dark Lord
+<br>Miss Circle
+<br>The Skinz
+<br>Marta
+<br>Sulphuric Fog
+<br>The Nun
+<br>Coronation Day Entity
+
 # ROTATION BETA
 ### Boss Pack 1
 Doctor Octopus

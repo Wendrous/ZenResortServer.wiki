@@ -1,252 +1,228 @@
-# MOD PACK ALPHA
-Astolfo Bean Plushie
-<br>Booty Executioner Heavies
-<br>Holy Grail Trio
-<br>Mr. Shakedown
-<br>Minos Prime
+List of boss packs including names of bosses. There are at least 30 bosses in each packs. 
+The shuffler will choose 15 bosses from the loaded pack.
 
-# MOD PACK BETA
-Spanish Liberty Prime
-<br>PTSD Sephiroth
-<br>Sonic Fandub Duo
-<br>Jo Amon
-<br>Sisyphus Prime
-<br>Something Wicked
-
-# ROTATION ALPHA
-### Boss Pack 1
+### Remix Pack 1
 Slender Man, Kate & Charlie
-<br>Babu & Kuszo
-<br>Lambent Gunker
-<br>Cazadors
-<br>Jetstream Sam
-<br>Fiddletsicks
-<br>Dullahan
-<br>Homelander
-
-### Boss Pack 2
-Murder Monkeys
-<br>Huggy Wuggy
-<br>Anita Anderson
-<br>Slashers & Ubermorph
-<br>Scrake
+<br>Remnant & Intelligencer (Amnesia MOD)
+<br>The Joker (Batman)
+<br>George Romero (Call Of Duty)
+<br>Chef Gregs (Joke)
+<br>Craig & Mace (Cry Of Fear)
+<br>Toy Master (Killing Floor)
+<br>Fiddlesticks (League Of Legends)
+<br>Jetstream Sam (Metal Gear Rising)
 <br>Paranoia
-<br>Dojima Lieutenants
-<br>Bill Cipher
+<br>Anita Anderson (Grey)
+<br>Dr Trager (Outlast)
+<br>Bulldozer & Cloaker (PAYDAY)
+<br>Huggy Wuggy (Poppy Playtime)
+<br>Driller Killer (Power Drill Massacre)
+<br>Night Ripper (The Night Ripper)
+<br>Nemesis (Resident Evil)
+<br>Egyptian Gods (Shin Megami Tensei V)
+<br>Sniper Gang (Joke)
+<br>Bandits (S.T.A.L.K.E.R)
+<br>Kazuya Mishima (Tekken)
+<br>Abominations (TERA)
+<br>Trollge (Joke)
+<br>Homelander (The Boys)
+<br>Koishi & Satori (Touhou)
+<br>Ayuwoki (Joke)
+<br>Moebius M & N (Xenoblade)
+<br>Kazuma Kiryu & Akira Nishikiyama (Like A Dragon)
+<br>Goro Majima (Like A Dragon)
+<br>Von Lycaon (Zenless Zone Zero)
 
-### Boss Pack 3
-Pyramid Head
-<br>Glamrock Trio
-<br>Sundowner
-<br>Rave Slashers
-<br>Tsukuyomi & Froppy
-<br>Avogadro
-<br>Piggsy
-<br>Tor
+### Remix Pack 2
+Knight Artorias (Dark Souls)
+<br>Grunt & Brute (Amnesia)
+<br>Ghostface (Scream)
+<br>Scarecrow (Batman)
+<br>Panzer Soldat (Call Of Duty)
+<br>Booty Trio (Joke)
+<br>Aka Manto (Chilla's Art Aka Manto)
+<br>Rave Slashers (Call Of Duty)
+<br>Sonic.EYX (Creepypasta)
+<br>Demo Samedi (Joke)
+<br>Doctor (Dead By Daylight)
+<br>Monkeys (Dark Deception)
+<br>Liberty Prime (Fallout)
+<br>Jason Voorhees (Friday The 13th)
+<br>F.E.A.R Replica Force (F.E.A.R)
+<br>Locust Beserker (Gears Of War)
+<br>Jacket (Hotline Miami)
+<br>Bill Cipher (Gravity Falls)
+<br>Babu & Kuszo (Grey)
+<br>Richard Boderman (Crack-Life)
+<br>The Rake (In Silence)
+<br>Smoker (Left 4 Dead)
+<br>Jhin (League Of Legends)
+<br>Froppy & Tsukuyomi (My Hero Academia) 
+<br>Trypophobia 
+<br>Poopin Gang (Joke)
+<br>Monkey Man (Killing Floor)
+<br>Senthia
+<br>Marcus (Underhell)
+<br>Moebius DJ, K, OP, S (Xenoblade)
 
-### Boss Pack 4
-Driller Killer
-<br>Hazmat Trio
-<br>Tuurngait Hunter
-<br>Knight Artorias
-<br>The Cannibal
-<br>The Addiction
-<br>Russell Northrop
-<br>Ayuwoki Michael Jackson & Miracle Johnson
+### Remix Pack 3
+Xenomorph (Alien: Isolation)
+<br>Killer Croc (Batman)
+<br>Margwas (Call Of Duty)
+<br>Mangler (Call Of Duty)
+<br>Burnouts (Bulletstorm)
+<br>Sawrunner & Sawer (Cry Of Fear)
+<br>Demogorgon (Stranger Things)
+<br>Lucy (Elfen Lied)
+<br>Monoculus
+<br>Miss Circle (Fundamental Paper Education)
+<br>Omni-Man (Invincible)
+<br>Cerberus (Manhunt)
+<br>Smileys (Manhunt)
+<br>Barney (Half-Life)
+<br>Khamsin (Metal Gear Rising)
+<br>Chris Walker (Outlast)
+<br>Lobotomy Cop (Joke)
+<br>SF2 Touhou
+<br>Shrek (Joke)
+<br>SCP-049 (SCP Containment Breach)
+<br>Lewis Pepper (Mystery Skulls)
+<br>WTF Hololand (Joke)
+<br>T-Pose Heavy (Joke)
+<br>Flandre & Remilia (Touhou)
+<br>Dullahan (Vinductus)
+<br>Habitant & Juggernaut (Vinductus)
+<br>Moebius E, Q, U, V (Xenoblade)
+<br>Mr Shakedowns (Like A Dragon)
+<br>Markiplier (Joke)
+<br>Soldier 11 (Zenless Zone Zero)
+<br>Warwick (League Of Legends)
 
-### Boss Pack 5
-Senator Armstrong
-<br>Prisoners
-<br>Green Goblin
-<br>Trypophobia
-<br>Torna Trio
-<br>Jhin
-<br>The Antagonist
-<br>Von Lycaon
-
-### Boss Pack 6
-The Bogeyman
-<br>Saskia & Andrew
-<br>Ferryman
-<br>Kazuma Kiryu & Akira Nishikiyama
-<br>Burnouts
-<br>Goliath & Psychos
-<br>Book Simon
-<br>Lao Gui
-
-### Boss Pack 7
-The Attraction
-<br>Mr. X
-<br>Joy Joy Gang
-<br>Jaraxxus
-<br>Michael Myers
-<br>Leo Kasper
-<br>Lucy
-<br>Lethal Company Gang
-
-### Boss Pack 8
-Russian Mangler Soldier + Valkyrie Drone
-<br>Omni-Man
-<br>Smoker
-<br>Mannequin
-<br>Bobbies
-<br>Consul M & N
-<br>Jason Voorhees
-
-### Boss Pack 9
-The Dark Lord
-<br>Miss Circle
-<br>The Skinz
-<br>Marta
+### Remix Pack 4
+Buffy & Skinny (Amnesia MOD)
+<br>Bay Harbour Butcher (Dexter)
+<br>Addiction (Afraid Of Monsters)
+<br>Russel Northrop (Bully)
+<br>Trickster (Dead By Daylight)
+<br>Reaper Nurse (Dark Deception)
+<br>Marauder (DOOM Eternal)
+<br>Slashers & Ubermorph (Dead Space)
+<br>Discord Mod (Joke)
+<br>Cazaor (Fallout)
+<br>Glamrock Band (Five Nights At Freddy's Security Breach)
+<br>The Witch (Left 4 Dead)
+<br>Lethal Company monsters
+<br>Sett (League Of Legends)
+<br>Leo Kasper & Daniel Lamb (Manhunt)
 <br>Sulphuric Fog
-<br>The Nun
-<br>Coronation Day Entity
+<br>Kamukura (Joke)
+<br>PHD Gang (Joke)
+<br>Russian Gandalf & Palpatine (Joke)
+<br>Pyramid Head (Silent Hill)
+<br>Not Important (Hated)
+<br>Nun (Nun Massacre)
+<br>Leland Coyle (The Outlast Trials)
+<br>Mr. X (Resident Evil)
+<br>SCP-106, 173, 096 (SCP Containment Breach)
+<br>Robot Girl (SOMA)
+<br>Bob Velseb (Spooky Month)
+<br>Headless Kamikazes (Serious Sam)
+<br>The Cryptid
+<br>Moebius B, H, I, R (Xenoblade)
+<br>Chryssalid (XCOM)
 
-# ROTATION BETA
-### Boss Pack 1
-Doctor Octopus
-<br>Goro Majima
-<br>Bethel Gang
-<br>Jin Yoshida
-<br>Liberty Prime
-<br>Hatred & Floaters
-<br>The Singularity
-<br>Sephiroth
-
-### Boss Pack 2
-Aka Manto
-<br>The Bunker
-<br>Locust Berserker
-<br>Villar
-<br>Brumak
-<br>Gargantua
-<br>Kazuya Mishima
-<br>Albert Wesker & Jill Valentine
-
-### Boss Pack 3
-T-800
-<br>Reapers
-<br>Witch
-<br>Raiden Shogun
-<br>Pyke
-<br>Killing Floor Toy Masters
-<br>Beheaded Kamikazes & Rocketeer
-<br>Khamsin
-
-### Boss Pack 4
-GOHOME
-<br>Reaper Nurses
-<br>Chryssalid
-<br>Abominations
-<br>Mutant Bosses
-<br>Spaceland Duo
+### Remix Pack 5
+Armless (Found On The Tape)
+<br>Firefly (Batman)
+<br>Thrasher (Call Of Duty)
+<br>Baldi Basics team
+<br>Trapper (Dead By Daylight)
+<br>Hangry, Lucky, Penny (Dark Deception)
+<br>Billy Herrington (Joke)
+<br>Lucifer & Justice (Helltaker)
+<br>Medium ZEDs (Killing Floor)
+<br>Piggsy (Manhunt)
+<br>Sundowner (Metal Gear Rising)
 <br>Phasmo
-<br>Armless
+<br>Brumak (Call Of Duty)
+<br>Opfor Gang (Half Life)
+<br>Eddie Gluskin (Outlast)
+<br>Hazmat Zombies (Paranoia)
+<br>Hunter (Penumbra)
+<br>Reapers (Resident Evil)
+<br>Prisoners (Silent Hill)
+<br>Dr Octopus (Spider-Man)
+<br>Quadralex (SiN Episodes)
+<br>T-800 (Terminator)
+<br>The Boiled One
+<br>Sisypheans (ULTRAKILL)
+<br>Freddy Krueger (Nightmare On Elm Street)
+<br>Upon Us Gang (Joke)
+<br>Bobby (We Are Happy Few)
+<br>WTF Sports (Joke)
+<br>Torna Gang (Xenoblade)
 
-### Boss Pack 5
-Manhunt Smileys
-<br>Margwas
-<br>Herex & Ghostmane Stalker
-<br>Night Ripper
-<br>The Rake
-<br>Blood Warden
-<br>Sett
-<br>Marcus
-
-### Boss Pack 6
-Xenomorph
-<br>Monsoon
-<br>Leland Coyle
-<br>Terry Akers
-<br>Nemesis
-<br>Craig & Sawrunner
-<br>Quadralex
-<br>Mr. White
+### Remix Pack 6
+Projectionist (Bendy and the Ink Machine)
+<br>Blood Warden (Call Of Duty)
+<br>Spaceland Clowns (Call Of Duty)
+<br>Leatherface (Texan Chainsaw Massacre)
+<br>Deathslinger (Dead By Daylight)
+<br>Sephiroth (Final Fantasy)
+<br>Upheaval Gang (Joke)
+<br>Claudia (GOHOME)
+<br>Matriarch (Killing Floor)
+<br>Rick Astley (Joke)
+<br>Scrake (Killing Floor)
+<br>Skinz (Manhunt)
+<br>Deadpool & Wolverine (X-Men)
+<br>Monsoon (Metal Gear Rising)
+<br>Mutants (Paranoia)
+<br>PTSD Summer Gang (Joke)
+<br>Albert Wesker (Resident Evil)
+<br>SCP-860-2 (SCP Containment Breach)
+<br>Apocrea (Spiral Knights)
+<br>Super Keller (Joke)
+<br>Gremlins(Spiral Knights)
+<br>Skelebros (Joke)
+<br>Construct Infected (SOMA)
+<br>Green Goblin (Spider-Man)
+<br>Argons (TERA)
+<br>Mannequins (ULTRAKILL)
+<br>Swords Machine (ULTRAKILL)
+<br>Gutterman (ULTRAKILL)
+<br>Lao Gui (Like A Dragon)
+<br>Dojima Lieutenant (Like A Dragon)
+<br>Ferryman (ULTRAKILL)
 
 ### Boss Pack 7
-Thrasher
-<br>Construct Infected
-<br>The Director
-<br>Mace & Sawer
-<br>KF2 Bloat
-<br>Trollge
-<br>OpFor
-<br>The Demogorgon
-
-### Boss Pack 8
-<br>Intelligencer
-<br>Barney
-<br>Freddy Krueger
-<br>Jacket
-<br>Deadpool & Wolverine
-<br>The Cryptid
-<br>Swordsmachine
-<br>Moebius E, Q, U & V
-
-# SET BOSS PACKS
-### Funny Fools Pack 1
-Ifni Chair & Chanir
-<br>Chef Greg's Gang
-<br>Discord Mod
-<br>Billy Herrington
-<br>Richard Boderman & Super Keller
-<br>Izuru Kamukura
-<br>Freddie Mercury
-<br>Russian Palpatine & King Gandalf
-<br>Shrek
-<br>S.T.A.L.K.E.R Bandits
-<br>Ena & Patrick
-<br>Hololand Trio
-
-### Funny Fools Pack 2
-Booty Burglar Trio
-<br>Demo Samedi
-<br>Drug Trio
-<br>Lewis Pepper
-<br>Rick Astley
-<br>Upheaval Trio
-<br>Upon Us Esco Bars
-<br>Sports Mr. X & Nemesis
-
-### PTSD Pack
-PTSD Emo Boys
-<br>PTSD Boxes
-<br>PTSD Poopin Gang
-<br>PTSD Summering Steadies
-
-### SCP Pack
-SCP-049
-<br>SCP-173
-<br>SCP-096
-<br>SCP-106
-<br>SCP-682
-<br>SCP-860-2
-<br>SCP-178-1
-
-### Survival Pack
-Xenomorph
-<br>Jason Voorhees
-<br>The Director
-<br>Omni-Man
-<br>KF2 Bloat
-<br>KF2 Patriarch
-<br>KF2 Matriarch
-<br>Monsoon
-<br>Chris Walker
-<br>Dr. Trager
-<br>Eddie Gluskin
-<br>Mr. X & Lickers
-<br>Nemesis
-<br>Homelander
-
-### Touhou Bosses
-The Tormented
-<br>Cirno
-<br>Nue Houjuu
-<br>Scarlet Sisters
-<br>Komeiji Sisters
-
-### PvE Bosses
-Jitterskull & Sjas
-<br>Smoldering Cammuravi
-<br>Silvercoat Ethel
+The Beast (Amnesia: The Bunker)
+<br>Worst Nightmare Batman (Batman)
+<br>Gargantua (Half Life)
+<br>Avogadro (Call Of Duty)
+<br>Book Simon (Cry Of Fear)
+<br>Springtrap (Five Nights At Freddy's)
+<br>The Dark Lord (DOOM Eternal) 
+<br>Drug Gang (Joke)
+<br>Vanessa Afton (Five Nights At Freddy's)
+<br>Ticker (Gears Of War)
+<br>Steve & Floaters (Grey MOD)
+<br>Patriarch (Killing Floor)
+<br>Pyke (League Of Legends)
+<br>Wardogs (Manhunt)
+<br>Venom (Marvel Rivals)
+<br>Senator Armstrong (Metal Gear Rising)
+<br>Dabi & Toga (My Hero Academia)
+<br>Sisters of the Damned 
+<br>Villar
+<br>Marta (Outlast)
+<br>Postal Dudes (POSTAL)
+<br>Emo Gang (Joke)
+<br>Freddie Mercury (Joke)
+<br>SCP-682 (SCP Containment Breach)
+<br>Bogeyman (Silent Hill)
+<br>Jin Yoshida (SOMA)
+<br>Utsuho Reiuji (Touhou)
+<br>WTF Ena & Patrick (Joke)
+<br>Fortnite Majima & John Yakuza (Joke)
+<br>King Eggman (Sonic and the Black Knight)

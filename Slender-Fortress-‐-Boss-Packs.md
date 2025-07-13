@@ -195,7 +195,7 @@ Projectionist (Bendy and the Ink Machine)
 <br>Dojima Lieutenant (Like A Dragon)
 <br>Ferryman (ULTRAKILL)
 
-### Boss Pack 7
+### Remix Pack 7
 The Beast (Amnesia: The Bunker)
 <br>Worst Nightmare Batman (Batman)
 <br>Gargantua (Half Life)

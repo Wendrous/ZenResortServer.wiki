@@ -50,7 +50,7 @@
 * slender_offices_r2a_fix  
 * slender_return_to_freddys_b4  
 * slender_the_ward_r1a  
-## Adventure Map Pack
+## Joke
 * slender_boxes_v1
 * slender_fantasy_v2a
 * slender_greg_pizzeria_v3b

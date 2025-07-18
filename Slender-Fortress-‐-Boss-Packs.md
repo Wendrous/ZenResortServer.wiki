@@ -101,7 +101,7 @@ Xenomorph (Alien: Isolation)
 
 ### Remix Pack 4
 Buffy & Skinny (Amnesia MOD)
-<br>Bay Harbour Butcher (Dexter)
+<br>Bay Harbor Butcher (Dexter)
 <br>Addiction (Afraid Of Monsters)
 <br>Russel Northrop (Bully)
 <br>Trickster (Dead By Daylight)

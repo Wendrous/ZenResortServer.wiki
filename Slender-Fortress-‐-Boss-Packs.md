@@ -367,3 +367,38 @@ Xenomorph
 <br>Trollge
 <br>WTF Patrick
 <br>Fortnite Majima
+
+### Funny Fools
+Baldi's Basics team
+<br>PTSD Booty Burglar gang
+<br>Chef Gregs
+<br>Demo Samedi
+<br>Discord Mod
+<br>PTSD Drug gang
+<br>Billy Herrington
+<br>Richard Boderman
+<br>Super Keller
+<br>Lewis Pepper
+<br>PTSD Emo gang
+<br>PTSD PHD gang
+<br>PTSD Poopin gang
+<br>PTSD Summer gang
+<br>PTSD Turbulence Cop
+<br>Freddie Mercury
+<br>Rick Astley
+<br>Russian Gandalf & Palpatine
+<br>Shrek & Donkey
+<br>Boxes
+<br>T-Pose Heavy
+<br>Ayuwoki
+<br>Trollge
+<br>PTSD Upheaval gang
+<br>PTSD Escobar gang
+<br>PTSD LNB gang
+<br>WTF Ena & Patrick
+<br>WTF Hololand
+<br>WTF Sports Mr. X &  Nemesis
+<br>Fortnite Majima & John Yakuza
+<br>Markiplier
+<br>Sniper gang
+<br>S.T.A.L.K.E.R Bandits

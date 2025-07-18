@@ -1,6 +1,8 @@
 List of boss packs including names of bosses. There are at least 30 bosses in each packs. 
 The shuffler will choose 15 bosses from the loaded pack.
 
+# MAIN ROTATION
+
 ### Remix Pack 1
 Slender Man, Kate & Charlie
 <br>Remnant & Intelligencer (Amnesia MOD)

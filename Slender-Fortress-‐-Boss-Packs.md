@@ -228,3 +228,142 @@ The Beast (Amnesia: The Bunker)
 <br>WTF Ena & Patrick (Joke)
 <br>Fortnite Majima & John Yakuza (Joke)
 <br>King Eggman (Sonic and the Black Knight)
+
+# SPECIAL BOSS PACKS
+
+### Survival Games
+Xenomorph
+<br>The Beast
+<br>The Joker
+<br>George Romero
+<br>Chef Gregs
+<br>Sawrunner
+<br>Sonic.EYX
+<br>Attraction
+<br>The Dark Lord
+<br>Bay Harbour Butcher
+<br>Lucy
+<br>FNAF 1 Animatronics
+<br>FNAF 2 Animatronics
+<br>Glamrock Trio
+<br>Vanessa Afton
+<br>Miss Circle
+<br>Locust Berserker
+<br>Richard Boderman
+<br>The Rake
+<br>Omni-Man
+<br>Matriarch
+<br>Patriarch
+<br>Scrake
+<br>Smoker
+<br>Witch
+<br>Sett
+<br>Leo Kasper
+<br>Sulphuric Fog
+<br>Phasmo
+<br>Chris Walker
+<br>Dr Trager
+<br>Eddie Gluskin
+<br>Marta
+<br>Leland Coyle
+<br>Bulldozer & Cloaker
+<br>PTSD Summer Gang
+<br>Freddie Mercury
+<br>Albert Wesker
+<br>Rick Astley
+<br>SCP-682
+<br>Shrek
+<br>S.T.A.L.K.E.R Bandits
+<br>The Boiled One
+<br>Homelander
+<br>Ayuwoki
+<br>Fortnite Majima & John Kiryu
+<br>Goro Majima
+
+### Survival Games (Arena)
+Joker
+<br>Batman Visional
+<br>George Romero
+<br>Avogadro
+<br>Pootis Engage
+<br>Sonic.EYX
+<br>Marauder
+<br>The Dark Lord
+<br>Sawrunner
+<br>Attraction
+<br>Deathslinger
+<br>Miss Circle
+<br>Billy Herrington
+<br>Lucifer & Justice
+<br>Barney
+<br>Patriarch
+<br>King Eggman
+<br>Smoker
+<br>Leo Kasper
+<br>Venom
+<br>Lewis Pepper
+<br>Phasmo
+<br>Chris Walker
+<br>Leland
+<br>Postal Dudes
+<br>PTSD Emo Gang
+<br>PTSD Summer Gang
+<br>PTSD Turbulence Cop
+<br>Nemesis
+<br>Albert Wesker
+<br>SCP-096
+<br>Shrek
+<br>Doctor Octopus
+<br>Bob Velseb
+<br>Sniper Gang
+<br>Ingo & Emmet
+<br>Senthia
+<br>Koishi & Satori
+<br>Ferryman
+<br>Bobbies
+<br>Markiplier
+<br>Von Lycaon
+<br>The Boiled One
+
+### Survival Games (Hide n' Hunt)
+Xenomorph
+<br>Charlie
+<br>Batman Visional
+<br>Bay Harbour Butcher
+<br>Book Simon
+<br>Sawrunner
+<br>Sonic.EYX
+<br>Ubermorph
+<br>Jason Voorhees
+<br>Foxy
+<br>Vanessa Afton
+<br>Miss Circle
+<br>Billy Herrington
+<br>Locust Berserker
+<br>Lucifer
+<br>Richard Boderman
+<br>Barney
+<br>Scrake
+<br>Witch
+<br>Jester
+<br>Fiddlesticks
+<br>The Rake
+<br>Pyke
+<br>Piggsy
+<br>Eddie Gluskin
+<br>Chris Walker
+<br>Huggy Wuggy
+<br>Driller Killer
+<br>Rick Astley
+<br>SCP-096
+<br>S.T.A.L.K.E.R Bandits
+<br>Senthia
+<br>T-Pose Heavy
+<br>The Boiled One
+<br>Ayuwoki
+<br>Homelander
+<br>Quandale Dungle
+<br>John Emmet
+<br>Trollge
+<br>WTF Patrick
+<br>Fortnite Majima

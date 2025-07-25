@@ -5,31 +5,33 @@ The shuffler will choose 15 bosses from the loaded pack.
 
 ### Core Pack
 Slender Man, Kate & Charlie
-<br> ADMIN Astolfo Bean Plushie
-<br> ADMIN Armless Fork 
-<br> ADMIN Margwas & Furies
-<br> ADMIN Pootis Engage
-<br> ADMIN Boat Simon 
-<br> Coronation Day
-<br> ADMIN Discord Mod
-<br> ADMIN Liberty Prime
-<br> ADMIN Fat Man
-<br> ADMIN Alice
-<br> ADMIN French Paranights
-<br> ADMIN Jhin
-<br> ADMIN Sett
-<br> ADMIN Mental Sniper
-<br> ADMIN Sulphuric Fog VTuber
-<br> ADMIN Sephiroth
-<br> ADMIN Toliver Snipes
-<br> ADMIN King Eggman & Memphis
-<br> ADMIN Kazuya Mishima
-<br> ADMIN Minos Prime
-<br> ADMIN Sisyphus Prime
-<br> ADMIN Something Wicked
-<br> ADMIN Urio & Wega
-<br> ADMIN Moebius X, Y & Z
-<br> ADMIN Jo Amon & So Amon
+Coronation Day
+
+### Core Pack - Admin
+<br> Astolfo Bean Plushie
+<br> Armless Fork 
+<br> Margwas & Furies
+<br> Pootis Engage
+<br> Boat Simon 
+<br> Discord Mod
+<br> Liberty Prime
+<br> Fat Man
+<br> Alice
+<br> French Paranights
+<br> Jhin
+<br> Sett
+<br> Mental Sniper
+<br> Sulphuric Fog VTuber
+<br> Sephiroth
+<br> Toliver Snipes
+<br> King Eggman & Memphis
+<br> Kazuya Mishima
+<br> Minos Prime
+<br> Sisyphus Prime
+<br> Something Wicked
+<br> Urio & Wega
+<br> Moebius X, Y & Z
+<br> Jo Amon & So Amon
 
 ### Remix Pack 1
 Remnant & Intelligencer (Amnesia MOD)

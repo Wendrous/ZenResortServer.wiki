@@ -3,9 +3,36 @@ The shuffler will choose 15 bosses from the loaded pack.
 
 # MAIN ROTATION
 
-### Remix Pack 1
+### Core Pack
 Slender Man, Kate & Charlie
-<br>Remnant & Intelligencer (Amnesia MOD)
+<br> ADMIN Astolfo Bean Plushie
+<br> ADMIN Armless Fork 
+<br> ADMIN Margwas & Furies
+<br> ADMIN Pootis Engage
+<br> ADMIN Boat Simon 
+<br> Coronation Day
+<br> ADMIN Discord Mod
+<br> ADMIN Liberty Prime
+<br> ADMIN Fat Man
+<br> ADMIN Alice
+<br> ADMIN French Paranights
+<br> ADMIN Jhin
+<br> ADMIN Sett
+<br> ADMIN Mental Sniper
+<br> ADMIN Sulphuric Fog VTuber
+<br> ADMIN Sephiroth
+<br> ADMIN Toliver Snipes
+<br> ADMIN King Eggman & Memphis
+<br> ADMIN Kazuya Mishima
+<br> ADMIN Minos Prime
+<br> ADMIN Sisyphus Prime
+<br> ADMIN Something Wicked
+<br> ADMIN Urio & Wega
+<br> ADMIN Moebius X, Y & Z
+<br> ADMIN Jo Amon & So Amon
+
+### Remix Pack 1
+Remnant & Intelligencer (Amnesia MOD)
 <br>The Joker (Batman)
 <br>George Romero (Call Of Duty)
 <br>Chef Gregs (Joke)
@@ -27,6 +54,7 @@ Slender Man, Kate & Charlie
 <br>Kazuya Mishima (Tekken)
 <br>Abominations (TERA)
 <br>Trollge (Joke)
+<br>Smileys (Manhunt)
 <br>Homelander (The Boys)
 <br>Koishi & Satori (Touhou)
 <br>Ayuwoki (Joke)
@@ -80,7 +108,6 @@ Xenomorph (Alien: Isolation)
 <br>Miss Circle (Fundamental Paper Education)
 <br>Omni-Man (Invincible)
 <br>Cerberus (Manhunt)
-<br>Smileys (Manhunt)
 <br>Barney (Half-Life)
 <br>Khamsin (Metal Gear Rising)
 <br>Chris Walker (Outlast)

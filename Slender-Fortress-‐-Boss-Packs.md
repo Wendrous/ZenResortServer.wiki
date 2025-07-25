@@ -5,7 +5,7 @@ The shuffler will choose 15 bosses from the loaded pack.
 
 ### Core Pack
 Slender Man, Kate & Charlie
-Coronation Day
+<br> Coronation Day
 
 ### Core Pack - Admin Bosses
 Astolfo Bean Plushie
@@ -48,6 +48,7 @@ Remnant & Intelligencer (Amnesia MOD)
 <br>Bulldozer & Cloaker (PAYDAY)
 <br>Huggy Wuggy (Poppy Playtime)
 <br>Driller Killer (Power Drill Massacre)
+<br>MNHR-S2305 & Corrupted ARARs (Signalis)
 <br>Night Ripper (The Night Ripper)
 <br>Nemesis (Resident Evil)
 <br>Egyptian Gods (Shin Megami Tensei V)
@@ -132,6 +133,7 @@ Xenomorph (Alien: Isolation)
 Buffy & Skinny (Amnesia MOD)
 <br>Bay Harbor Butcher (Dexter)
 <br>Addiction (Afraid Of Monsters)
+<br>Deathstroke (Batman: Arkham Origins)
 <br>Russel Northrop (Bully)
 <br>Trickster (Dead By Daylight)
 <br>Reaper Nurse (Dark Deception)

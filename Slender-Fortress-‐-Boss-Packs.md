@@ -7,8 +7,8 @@ The shuffler will choose 15 bosses from the loaded pack.
 Slender Man, Kate & Charlie
 Coronation Day
 
-### Core Pack - Admin
-<br> Astolfo Bean Plushie
+### Core Pack - Admin Bosses
+Astolfo Bean Plushie
 <br> Armless Fork 
 <br> Margwas & Furies
 <br> Pootis Engage

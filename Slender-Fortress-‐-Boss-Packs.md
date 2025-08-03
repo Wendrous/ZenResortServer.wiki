@@ -336,7 +336,7 @@ Joker
 <br>Phasmo
 <br>Chris Walker
 <br>Leland
-<br>Postal Dudes
+<br>Postal Dude
 <br>PTSD Emo Gang
 <br>PTSD Summer Gang
 <br>PTSD Turbulence Cop
@@ -355,6 +355,17 @@ Joker
 <br>Markiplier
 <br>Von Lycaon
 <br>The Boiled One
+<br>Rave Super Slasher
+<br>Sephiroth
+<br>Jhin
+<br>Armstrong
+<br>Jetstream Sam
+<br>Khamsin
+<br>Monsoon
+<br>Sundowner
+<br>Tsukuyomi
+<br>Sulphuric Fog
+<br>Terminator
 
 ### Survival Games (Hide n' Hunt)
 Xenomorph

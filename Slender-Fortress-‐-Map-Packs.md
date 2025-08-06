@@ -51,10 +51,15 @@
 * slender_return_to_freddys_b4  
 * slender_the_ward_r1a  
 ## Joke
-* slender_boxes_v1
 * slender_fantasy_v2a
 * slender_greg_pizzeria_v3b
 * slender_hololand_b1
 * slender_hysteria_v1
 * slender_snickles_v1
 * slender_spongebob_v1b
+## Arena
+* slender_boxes_v1
+* slender_biotics_lab_v1b
+* slender_phoenix_v2
+* slender_shadowraid_v1a
+* slender_zen_arena_classic_r1
